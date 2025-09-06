@@ -1,0 +1,3 @@
+C:/Users/Arwa Khaled/CLionProjects/ukh1/cmake-build-debug/CMakeFiles/ukh1.dir
+C:/Users/Arwa Khaled/CLionProjects/ukh1/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/Arwa Khaled/CLionProjects/ukh1/cmake-build-debug/CMakeFiles/rebuild_cache.dir
